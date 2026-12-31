@@ -1,0 +1,6 @@
+{
+  "name": "Combine Packages - Flexible Packaging Manufacturing Corporation",
+  "description": "Leading manufacturer of innovative flexible packaging, high-barrier laminates, printed rewind rolls, and customized pouches for global consumer and industrial brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
